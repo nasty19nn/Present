@@ -1,0 +1,58 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎂 С Днём Рождения!</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- 1️⃣ Первый экран - торт -->
+    <div id="cake-screen" class="screen active">
+        <div class="cake-container">
+            <div class="cake-wrapper">
+                <div class="cake">
+                    <div class="candle">
+                        <div class="flame" id="flame"></div>
+                    </div>
+                </div>
+                <div class="cake-body">
+                    <div class="cream-layer"></div>
+                    <div class="cream-layer"></div>
+                    <div class="cream-layer"></div>
+                    <span class="decoration">🍒</span>
+                    <span class="decoration">🍒</span>
+                    <span class="decoration">🍒</span>
+                </div>
+                <div class="cake-base"></div>
+            </div>
+            <h1 class="title">🎉 Задуй свечку! 🎉</h1>
+            <button id="blowBtn" class="blow-btn">💨 Задуть</button>
+        </div>
+    </div>
+
+    <!-- 2️⃣ Второй экран - летящие подарки -->
+    <div id="gifts-screen" class="screen">
+        <div id="gifts-container"></div>
+    </div>
+
+    <!-- 3️⃣ Всплывающее окно с поздравлением -->
+    <div id="birthday-message" class="message-popup hidden">
+        <div class="message-content">
+            <h2> С Днём Рождения! </h2>
+            <p>Желаю много денег, побывать в новых красивых местах, здоровья, счастья, сна, поменьше стресса, поюольше веселья. </p>
+            <p>Пусть все заветные мечты становятся целями! 💫</p>
+            <button class="close-btn" onclick="closeMessage()">Спасибочки💕</button>
+        </div>
+    </div>
+
+    <!-- 4️⃣ Четвёртый экран - сердечко из фото -->
+    <div id="heart-screen" class="screen">
+        <div class="heart-container" id="heartContainer">
+            <!-- Фото будут добавлены через JS -->
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
